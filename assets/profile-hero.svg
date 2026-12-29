@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Mudsiro — cinematic profile banner</title>
+  <desc id="desc">An original anime-inspired night skyline with a glowing moon, layered mountains, drifting lights, and dimensional neon lettering.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080b1c"/>
+      <stop offset=".48" stop-color="#17143a"/>
+      <stop offset="1" stop-color="#391c55"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fd83bd" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#ff5eae" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="letter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".48" stop-color="#c9ddff"/>
+      <stop offset="1" stop-color="#80aaff"/>
+    </linearGradient>
+    <radialGradient id="moonGlow">
+      <stop offset="0" stop-color="#fff5ef" stop-opacity=".75"/>
+      <stop offset=".3" stop-color="#ffadd6" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#d36dff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flare" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#70eaff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#9cecff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ff8ed2" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="titleGlow" x="-30%" y="-70%" width="160%" height="240%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="blur"/>
+      <feFlood flood-color="#68baff" flood-opacity=".65" result="color"/>
+      <feComposite in="color" in2="blur" operator="in" result="glow"/>
+      <feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grain" width="180" height="180" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="22" r=".7" fill="#fff" opacity=".17"/>
+      <circle cx="101" cy="55" r=".6" fill="#c6d9ff" opacity=".15"/>
+      <circle cx="62" cy="139" r=".8" fill="#fff" opacity=".13"/>
+      <circle cx="158" cy="117" r=".5" fill="#f7baff" opacity=".2"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="420" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#sky)"/>
+    <rect width="1200" height="420" fill="url(#grain)"/>
+    <circle cx="927" cy="153" r="166" fill="url(#moonGlow)"/>
+    <circle cx="927" cy="153" r="66" fill="#fff0ec" opacity=".9" filter="url(#softGlow)"/>
+    <circle cx="927" cy="153" r="55" fill="#fff7f2"/>
+    <path d="M0 278 Q160 235 315 280 T645 264 T930 267 T1200 245 V420 H0Z" fill="#171b3c"/>
+    <path d="M0 314 L145 235 235 290 360 207 494 305 625 241 763 304 900 222 1030 294 1142 228 1200 261 V420 H0Z" fill="#20234b" opacity=".9"/>
+    <path d="M0 334 L167 274 293 329 432 263 564 334 731 271 867 324 1010 270 1200 327 V420 H0Z" fill="#11182f"/>
+    <rect y="319" width="1200" height="101" fill="url(#horizon)"/>
+    <path d="M0 341 Q270 326 540 345 T1200 338" fill="none" stroke="#ff91d2" stroke-opacity=".46" stroke-width="2"/>
+    <g fill="#090e23" opacity=".96">
+      <path d="M0 420V351h32v-26h34v37h21v-56h44v26h21v-48h46v33h24v-17h39v31h28v-60h55v47h28v-29h47v39h25v-51h56v57h35v-34h47v29h28v-58h53v70h31v-45h51v32h25v-56h48v46h29v-29h39v39h30v-59h52v46h29v-28h41v42h40v-63h55v50h39v-31h51v41h28v-24h42v66Z"/>
+      <path d="M77 325h6v10h-6zm55 19h6v10h-6zm97-29h6v10h-6zm126 17h6v10h-6zm102-5h6v10h-6zm153 12h6v10h-6zm138-25h6v10h-6zm112 24h6v10h-6zm135-22h6v10h-6zm123 28h6v10h-6z" fill="#ffb5df" opacity=".7"/>
+    </g>
+    <g fill="#ffffff">
+      <circle cx="88" cy="82" r="1.7" opacity=".75"/><circle cx="195" cy="130" r="1.2" opacity=".7"/>
+      <circle cx="287" cy="57" r="1.4" opacity=".7"/><circle cx="412" cy="102" r="1.6" opacity=".8"/>
+      <circle cx="523" cy="65" r="1.1" opacity=".8"/><circle cx="1114" cy="88" r="1.6" opacity=".8"/>
+      <circle cx="1065" cy="204" r="1.2" opacity=".7"/><circle cx="780" cy="92" r="1.3" opacity=".7"/>
+    </g>
+    <g fill="#9cecff" filter="url(#softGlow)">
+      <circle cx="112" cy="193" r="2"><animate attributeName="opacity" values=".25;1;.25" dur="3.2s" repeatCount="indefinite"/></circle>
+      <circle cx="1074" cy="262" r="2"><animate attributeName="opacity" values="1;.2;1" dur="4.1s" repeatCount="indefinite"/></circle>
+      <circle cx="708" cy="117" r="1.7"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle>
+    </g>
+    <g transform="translate(600 188)" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="78" letter-spacing="10">
+      <text x="5" y="5" fill="#10152f" stroke="#10152f" stroke-width="13" stroke-linejoin="round">MUDSIRO</text>
+      <text x="3" y="3" fill="#33366b" stroke="#33366b" stroke-width="8" stroke-linejoin="round">MUDSIRO</text>
+      <text y="0" fill="url(#letter)" stroke="#eff8ff" stroke-width="1.2" stroke-linejoin="round" filter="url(#titleGlow)">MUDSIRO</text>
+    </g>
+    <path d="M352 219 H848" stroke="url(#flare)" stroke-width="2" opacity=".8">
+      <animate attributeName="opacity" values=".25;.95;.25" dur="3.8s" repeatCount="indefinite"/>
+    </path>
+    <text x="600" y="255" fill="#d5d9ff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" letter-spacing="7" opacity=".91">BUILD  ·  CREATE  ·  KEEP EXPLORING</text>
+    <g fill="none" stroke="#ff9bda" stroke-width="1.5" opacity=".75">
+      <path d="M252 166h16m-8-8v16"><animate attributeName="opacity" values=".15;.9;.15" dur="2.6s" repeatCount="indefinite"/></path>
+      <path d="M941 286h12m-6-6v12"><animate attributeName="opacity" values=".9;.2;.9" dur="3.4s" repeatCount="indefinite"/></path>
+    </g>
+    <path d="M0 0H1200" stroke="#9cecff" stroke-opacity=".55"/>
+  </g>
+</svg>
